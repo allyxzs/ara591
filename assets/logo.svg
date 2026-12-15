@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+<rect width="240" height="240" rx="36" fill="#1d3d2c"/>
+<g>
+<rect x="52" y="52" width="34" height="34" fill="#ecdcb9"/><rect x="86" y="52" width="34" height="34" fill="#b58863"/><rect x="120" y="52" width="34" height="34" fill="#ecdcb9"/><rect x="154" y="52" width="34" height="34" fill="#b58863"/>
+<rect x="52" y="86" width="34" height="34" fill="#b58863"/><rect x="86" y="86" width="34" height="34" fill="#ecdcb9"/><rect x="120" y="86" width="34" height="34" fill="#b58863"/><rect x="154" y="86" width="34" height="34" fill="#ecdcb9"/>
+<rect x="52" y="120" width="34" height="34" fill="#ecdcb9"/><rect x="86" y="120" width="34" height="34" fill="#b58863"/><rect x="120" y="120" width="34" height="34" fill="#ecdcb9"/><rect x="154" y="120" width="34" height="34" fill="#b58863"/>
+<rect x="52" y="154" width="34" height="34" fill="#b58863"/><rect x="86" y="154" width="34" height="34" fill="#ecdcb9"/><rect x="120" y="154" width="34" height="34" fill="#b58863"/><rect x="154" y="154" width="34" height="34" fill="#ecdcb9"/>
+</g>
+<rect x="44" y="44" width="152" height="152" fill="none" stroke="#6d4423" stroke-width="10"/>
+<text x="120" y="152" text-anchor="middle" font-size="104" fill="#171310" stroke="#f0e2c4" stroke-width="1.5">&#9822;</text>
+</svg>
