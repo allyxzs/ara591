@@ -1,0 +1,159 @@
+{
+  "jogador": "Marina (fictícia)",
+  "partidas": [
+    {
+      "data": "2026-11-07",
+      "adversario": "Rui",
+      "cor": "brancas",
+      "resultado": "vitoria",
+      "abertura": "Ruy Lopez",
+      "lances": 42,
+      "rating_adversario": 1680
+    },
+    {
+      "data": "2026-11-14",
+      "adversario": "Lia",
+      "cor": "pretas",
+      "resultado": "empate",
+      "abertura": "Defesa Siciliana",
+      "lances": 55,
+      "rating_adversario": 1750
+    },
+    {
+      "data": "2026-11-21",
+      "adversario": "Otávio",
+      "cor": "brancas",
+      "resultado": "vitoria",
+      "abertura": "Ruy Lopez",
+      "lances": 38,
+      "rating_adversario": 1620
+    },
+    {
+      "data": "2026-11-28",
+      "adversario": "Bia",
+      "cor": "pretas",
+      "resultado": "derrota",
+      "abertura": "Defesa Francesa",
+      "lances": 47,
+      "rating_adversario": 1810
+    },
+    {
+      "data": "2026-12-05",
+      "adversario": "Caio",
+      "cor": "brancas",
+      "resultado": "empate",
+      "abertura": "Gambito da Dama",
+      "lances": 60,
+      "rating_adversario": 1705
+    },
+    {
+      "data": "2026-12-12",
+      "adversario": "Rui",
+      "cor": "pretas",
+      "resultado": "vitoria",
+      "abertura": "Defesa Siciliana",
+      "lances": 44,
+      "rating_adversario": 1690
+    }
+  ],
+  "aberturas": [
+    {
+      "nome": "Ruy Lopez",
+      "eco": "C70",
+      "cor": "brancas",
+      "linha": "1.e4 e5 2.Cf3 Cc6 3.Bb5 a6",
+      "dominio": 4,
+      "revisoes": 9,
+      "ultima_revisao": "2026-12-10"
+    },
+    {
+      "nome": "Defesa Siciliana",
+      "eco": "B90",
+      "cor": "pretas",
+      "linha": "1.e4 c5 2.Cf3 d6 3.d4 cxd4",
+      "dominio": 3,
+      "revisoes": 6,
+      "ultima_revisao": "2026-11-08"
+    },
+    {
+      "nome": "Defesa Francesa",
+      "eco": "C11",
+      "cor": "pretas",
+      "linha": "1.e4 e6 2.d4 d5 3.Cc3 Cf6",
+      "dominio": 2,
+      "revisoes": 3,
+      "ultima_revisao": "2026-10-30"
+    },
+    {
+      "nome": "Gambito da Dama",
+      "eco": "D35",
+      "cor": "brancas",
+      "linha": "1.d4 d5 2.c4 e6 3.Cc3 Cf6",
+      "dominio": 5,
+      "revisoes": 12,
+      "ultima_revisao": "2026-12-13"
+    }
+  ],
+  "rating": [
+    {
+      "data": "2026-07-15",
+      "rating": 1580,
+      "fonte": "clube"
+    },
+    {
+      "data": "2026-08-15",
+      "rating": 1612,
+      "fonte": "clube"
+    },
+    {
+      "data": "2026-09-15",
+      "rating": 1604,
+      "fonte": "clube"
+    },
+    {
+      "data": "2026-10-15",
+      "rating": 1651,
+      "fonte": "torneio"
+    },
+    {
+      "data": "2026-11-15",
+      "rating": 1688,
+      "fonte": "torneio"
+    },
+    {
+      "data": "2026-12-15",
+      "rating": 1724,
+      "fonte": "torneio"
+    }
+  ],
+  "encontros": [
+    {
+      "clube": "Clube Central de Xadrez",
+      "data": "2026-12-19",
+      "horario": "19:30",
+      "local": "Salão principal",
+      "tipo": "rodada do interno"
+    },
+    {
+      "clube": "Clube Central de Xadrez",
+      "data": "2026-12-26",
+      "horario": "15:00",
+      "local": "Salão principal",
+      "tipo": "blitz de sábado"
+    },
+    {
+      "clube": "Praça dos Enxadristas",
+      "data": "2026-12-20",
+      "horario": "10:00",
+      "local": "Mesas de pedra",
+      "tipo": "jogo livre"
+    },
+    {
+      "clube": "Clube Central de Xadrez",
+      "data": "2026-12-05",
+      "horario": "19:30",
+      "local": "Salão principal",
+      "tipo": "rodada do interno"
+    }
+  ]
+}
